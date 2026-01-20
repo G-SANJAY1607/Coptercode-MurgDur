@@ -1,0 +1,9 @@
+export { Home } from './Home';
+export { Products } from './Products';
+export { ProductDetails } from './ProductDetails';
+export { Cart } from './Cart';
+export { Checkout } from './Checkout';
+export { UserProfile } from './UserProfile';
+export { SearchResults } from './SearchResults';
+export { Login } from './Login';
+export { Register } from './Register';
